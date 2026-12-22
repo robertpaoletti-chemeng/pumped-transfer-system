@@ -6,6 +6,8 @@ MATLAB model of water being pumped from one open tank to another through a 118 m
 
 ![Flowrate against time](results/flowrate_vs_time.png)
 
+🎥 **[Watch the 10-minute walkthrough](video/project_walkthrough.mp4)**, where I explain the design, the code and the results.
+
 ---
 
 ## The system
@@ -48,11 +50,12 @@ $$H_{sys} = \Delta z + \left(f_D\frac{L}{D} + K\right)\frac{v^2}{2g}$$
 
 | File | What it does |
 |---|---|
-| `pumped_transfer_model.m` | The full model, checks and plots |
-| `duty_point_animation.m` | Animates the operating point moving along the pump curve |
+| `src/pumped_transfer_model.m` | The full model, checks and plots |
+| `src/duty_point_animation.m` | Animates the operating point moving along the pump curve |
 | `results/` | Plots and the animation |
+| `video/project_walkthrough.mp4` | My narrated presentation of the project |
 
-Run `pumped_transfer_model.m` in MATLAB. No toolboxes are needed.
+Run `src/pumped_transfer_model.m` in MATLAB. No toolboxes are needed.
 
 ---
 
